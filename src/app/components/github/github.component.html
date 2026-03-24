@@ -1,0 +1,27 @@
+<!-- GITHUB -->
+
+<div class="journal">
+
+    <div class="first photo">
+        @if(ampliar === false){
+        <div>
+            <div class="image-container2">
+                @for (item of data; track item; let i = $index) {
+                <img (click)="getInfo(item)" [src]="item.imagen" alt="{{item.name}}">
+                }
+            </div>
+            <span class="caption">Profiles: {{ perfiles }}</span>
+
+        </div>
+        }
+        @else if(ampliar === true){
+        <div>
+            <div class="image-container">
+                <img (click)="cerrar()" [src]="foto">
+                <p>{{ nombre }}</p>
+            </div>
+        </div>
+        }
+    </div>
+
+</div>

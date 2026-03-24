@@ -1,0 +1,18 @@
+<div class="card">
+
+    <div class='photo' (click)="cambiarEpisodios()" style="background-image: url({{array[this.contador]?.image}});">
+    </div>
+    <div class="footer">
+        <div class="titles">
+            <h2 class='card-title'>{{array[this.contador]?.name}}</h2>
+        </div>
+    </div>
+    <div id='render-more'>
+        <button (click)="anteriorPersonaje()">ANTERIOR</button>
+        <button (click)="siguientePersonaje()">SIGUIENTE</button>
+    </div>
+    <div id='render-more'>
+        <button (click)="anteriorPagina()">Página</button>
+        <button (click)="siguientePagina()">Página</button>
+    </div>
+</div>

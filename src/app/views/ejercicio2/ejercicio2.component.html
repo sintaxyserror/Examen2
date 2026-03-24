@@ -1,0 +1,35 @@
+<!-- === ESTRUCTURA PRINCIPAL DEL EJERCICIO 2 === -->
+<div id="page">
+    <section>
+        <div class="content">
+            <div class="grid">
+                <!-- === COMPONENTE HIJO: CARRUSEL === -->
+                <!-- Componente para mostrar y navegar entre personajes -->
+                <app-carrusel 
+                    [array]="array"
+                    (paginaSiguiente)="paginaSiguiente($event)"
+                    (personajeCambiado)="actualizarPersonaje($event)"
+                    (mostrarEpisodios)="cambiarEpisodios($event)"
+                    [contador]="contador"
+                    [contadorPaginas]="contadorPaginas"
+                    [maximoPaginas]="maximoPaginas">
+                </app-carrusel>
+                
+                <!-- === COMPONENTE HIJO: EPISODIO === -->
+                <!-- Loop que itera sobre los episodios para mostrar -->
+                <!-- Nota: Aunque es un @for, normalmente solo hay 1 episodio en arrayEpisodios -->
+                @for(episodio of arrayEpisodios; track $index) {
+                    <app-episode 
+                        [name]="episodio.name"
+                        [air_date]="episodio.air_date"
+                        [episode]="episodio.episode"
+                        [totalEpisodios]="arrayEpisodes[contador]?.episodes?.length || 0"
+                        [indiceActual]="indiceEpisodioActual"
+                        (cambioEpisodio)="cambiarEpisodio($event)"
+                        [mostrarEpisodios]="cambiar">
+                    </app-episode>
+                }
+            </div>
+        </div>
+    </section>
+</div>

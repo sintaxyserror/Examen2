@@ -1,0 +1,22 @@
+<!-- === COMPONENTE EPISODE: MOSTRAR INFORMACIÓN DE EPISODIOS === -->
+<div class="card">
+    <div class="footer">
+        <div class="titles">
+            <!-- === CONTENIDO CONDICIONAL === -->
+            <!-- Solo muestra la información si mostrarEpisodios es true -->
+            @if(mostrarEpisodios === true) {
+                <!-- Interpolación: {{variable}} muestra el valor de la variable -->
+                <h2 class='card-title'>{{name}}</h2>        <!-- Nombre del episodio -->
+                <h2 class='card-title'>{{air_date}}</h2>     <!-- Fecha de emisión -->
+                <h2 class='card-title'>{{episode}}</h2>      <!-- Código del episodio -->
+            }
+        </div>
+    </div>
+    
+    <!-- === BOTONES DE NAVEGACIÓN === -->
+    <div id='render-more'>
+        <!-- Event Binding: (click) ejecuta un método cuando se hace clic -->
+        <button (click)="anteriorPagina()">ANTERIOR</button>    <!-- Botón para episodio anterior -->
+        <button (click)="siguientePagina()">SIGUIENTE</button>  <!-- Botón para siguiente episodio -->
+    </div>
+</div>
