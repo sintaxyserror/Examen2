@@ -1,59 +1,82 @@
-# Examen3
+# Examen 3
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.6.
+Aplicación web interactiva desarrollada con Angular 19 que integra múltiples APIs para proporcionar información sobre Rick and Morty, Pokémon, episodios y repositorios de GitHub.
 
-## Development server
+## Características
 
-To start a local development server, run:
+- Integración con APIs externas (Rick and Morty, Pokémon, GitHub)
+- Componentes reutilizables bien estructurados
+- Gestión de estado con RxJS
+- Interfaz responsiva y moderna
+- Navegación fluida entre secciones
+
+## Requisitos
+
+- Node.js (v18+)
+- npm (v9+)
+
+## Instalación
 
 ```bash
+git clone https://github.com/sintaxyserror/Examen2.git
+cd examen3
+npm install
+```
+
+## Desarrollo
+
+```bash
+# Ejecutar servidor de desarrollo
+npm start
+# o
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Accede a la aplicación en `http://localhost:4200/`
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Compilar
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Pruebas
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Estructura
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── carrusel/
+│   │   ├── episode/
+│   │   ├── github/
+│   │   └── header/
+│   ├── views/
+│   │   ├── ejercicio1/
+│   │   ├── ejercicio2/
+│   │   └── ejercicio3/
+│   ├── services/
+│   ├── models/
+│   └── app.routes.ts
+├── public/
+└── styles.css
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Secciones Principales
 
-## Additional Resources
+- **Ejercicio 1**: Integración de APIs y componentes básicos
+- **Ejercicio 2**: Consumo avanzado de datos externos
+- **Ejercicio 3**: Carrusel dinámico e integración de GitHub
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Licencia
+
+MIT
+
+---
+
+Desarrollado con Angular 19
